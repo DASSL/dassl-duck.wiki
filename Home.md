@@ -6,7 +6,7 @@
 * [ ] DYI instructions: recommend separate file from README; OK to add only for the most recent version, and update this doc as necessary if/when the design changes
 * [ ] Include images of finished version(s)?
 
-### Populate the report in the following order
+### Populate the repo in the following order
 
 * [ ] Original file(s) from thingiverse (?)
 * [ ] At least the last version with serif font
